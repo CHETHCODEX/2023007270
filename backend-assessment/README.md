@@ -1,10 +1,3 @@
-# backend-assessment
+# Backend Assessment
 
-Clean scaffold for the backend assessment workspace.
-
-## Structure
-
-- `logging_middleware`
-- `vehicle_scheduler`
-- `notification_app_be`
-- `notification_system_design.md`
+Please refer to the main [README.md](../README.md) in the root of the repository for setup, execution commands, and output screenshots for all the microservices.
